@@ -1,0 +1,8 @@
+[Initial run — before flow fix] maestro --udid R5CX52F15BX test qa/.maestro/flows --format junit --output qa/results/junit.xml
+[Passed] 01-launch-menu (14s)
+[Failed] 02-order-kimchi (39s) (Element not found: Id matching regex: .*btn_copy_order)
+[Passed] 03-order-fried-rice-extras (28s)
+[Passed] 04-order-grand-total (31s)
+[Passed] 05-persistence (28s)
+[Passed] 06-contact (10s)
+1/6 Flow Failed

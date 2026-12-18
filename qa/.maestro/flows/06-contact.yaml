@@ -1,0 +1,23 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 06 — Contact tab: order channels and footer
+# NOTE: do not tap the external links (Facebook / Messenger / SMS) — they leave the app.
+- launchApp:
+    clearState: true
+- tapOn:
+    id: '.*nav_contact'
+- waitForAnimationToEnd
+- assertVisible: 'Contact & Order Channels'
+- assertVisible: 'Facebook'
+- assertVisible: 'facebook\.com/bojikimchi'
+- assertVisible: 'Messenger'
+- assertVisible: 'Msg us: m\.me/bojikimchi'
+- scrollUntilVisible:
+    element:
+      text: 'SMS: 09614724006'
+    direction: DOWN
+- assertVisible: 'SMS'
+- scrollUntilVisible:
+    element:
+      text: '.*Bojji''s Kimchi · Handmade with ♥.*'
+    direction: DOWN

@@ -1,0 +1,11 @@
+
+Waiting for flows to complete...
+[Passed] 01-launch-menu (17s)
+[Passed] 02-order-kimchi (29s)
+[Passed] 03-order-fried-rice-extras (32s)
+[Passed] 04-order-grand-total (34s)
+[Passed] 05-persistence (29s)
+[Passed] 06-contact (12s)
+
+6/6 Flows Passed in 2m 33s
+

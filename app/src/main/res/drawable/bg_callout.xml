@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="72dp"
+    android:viewportWidth="360"
+    android:viewportHeight="72">
+    <!-- outer ticket shape: chamfered (notched) corners, dark crimson outline -->
+    <path
+        android:fillColor="@color/ticket_cream"
+        android:pathData="M12,1.5 H348 L358.5,12 V60 L348,70.5 H12 L1.5,60 V12 Z"
+        android:strokeColor="@color/heading_red_deep"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+    <!-- inner ticket outline (double border) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,7.5 H339 L352.5,21 V51 L339,64.5 H21 L7.5,51 V21 Z"
+        android:strokeColor="@color/heading_red_deep"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5" />
+</vector>

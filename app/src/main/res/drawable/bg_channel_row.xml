@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- dark-crimson row body with ink border and 16dp corners -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/menu_red_bar" />
+            <stroke android:width="2dp" android:color="@color/ink" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <!-- slim gold top rule (2dp high, inset from the corners) -->
+    <item
+        android:gravity="top"
+        android:height="2dp"
+        android:left="16dp"
+        android:right="16dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/amber" />
+            <corners android:radius="1dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- chili pepper body -->
+    <path
+        android:fillColor="@color/ribbon_red"
+        android:pathData="M33,13 C41,17 41,29 31,37 C25,42 17,45 9,45 C6,45 5,42 7,39 C17,35 23,29 27,21 C29,17 30,14 33,13 Z"
+        android:strokeColor="@color/heading_red_deep"
+        android:strokeWidth="1" />
+    <!-- stem -->
+    <path
+        android:fillColor="@color/chili_green"
+        android:pathData="M32,5 C34,8 37,10 41,10 L40,14 C35,14 31,11 29,7 Z" />
+</vector>

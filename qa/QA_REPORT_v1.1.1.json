@@ -1,0 +1,27 @@
+{
+  "verdict": "Passed",
+  "version": "1.1.1",
+  "version_code": 3,
+  "flows_passed": 6,
+  "flows_failed": [],
+  "checks": [
+    {"name": "APK install + version", "status": "PASS", "evidence": "adb install -r Success; dumpsys package versionName=1.1.1 versionCode=3 (pre+post install)"},
+    {"name": "Flow syntax", "status": "PASS", "evidence": "qa/validate-syntax.sh -> 6 checked, 0 failed"},
+    {"name": "Maestro flows", "status": "PASS", "evidence": "6/6 passed (2m28s); junit-v1.1.1.xml tests=6 failures=0"},
+    {"name": "QA-V11-1 Contact row body #65100D", "status": "PASS", "evidence": "dom #65100D: facebook 92.5%, messenger 92.3%, sms 93.5% (tol28)"},
+    {"name": "QA-V11-1 Contact amber top rule (thin)", "status": "PASS", "evidence": "#E3A24A 99.8%; thickness 6px=2.1dp (<=3dp) at x=540"},
+    {"name": "QA-V11-1 Contact cream title text", "status": "PASS", "evidence": "#FFF7EC glyph share: Facebook 17.9%, Messenger 21.0%, SMS 10.3%"},
+    {"name": "QA-V11-2 Order total full-height box", "status": "PASS", "evidence": "txt_summary_total [145,1774][935,1850] = 76px (27dp) >= 50px"},
+    {"name": "QA-V11-2 Order total inside viewport", "status": "PASS", "evidence": "bottom 1850 < viewport bottom 1980; summary_box [117,1619][963,1878] fully visible"},
+    {"name": "QA-V11-2 Order total glyphs rendered", "status": "PASS", "evidence": "dark glyph #5E0D0A-family 7.4%; ticket #F7E8C7 90.6% inside total bounds"},
+    {"name": "Order 2x2 action grid", "status": "PASS", "evidence": "4 buttons 412x146px (146x52dp, >=48dp), 2 rows y1512-1658 / y1681-1827; texts intact, no ellipsis"},
+    {"name": "Nav active indicator amber", "status": "PASS", "evidence": "dom #E3A24A 88.8% on Menu/Order/Contact"},
+    {"name": "Nav active label amber / inactive cream", "status": "PASS", "evidence": "active label amber 18.6-20.8% (0% cream); inactive label cream 15.4-16.9% (0% amber); inactive icon cream 15.7-40.7%"},
+    {"name": "Touch targets >= 48dp", "status": "PASS", "evidence": "nav 128x80dp; dish chips 114-206x48dp; extras 54-126x48dp; qty 48x48dp; action 146x52dp; links 332x68dp"},
+    {"name": "Overlap/clipping scan", "status": "PASS", "evidence": "no unexpected overlaps; only intentional price-pill-over-title (spec 5/6); no text exceeds parent"},
+    {"name": "Back from Order -> Menu", "status": "PASS", "evidence": "keyevent 4 -> nav_menu selected=true"},
+    {"name": "Copy order toast", "status": "PASS", "evidence": "logcat: Toast show caller = MainActivity.copyOrder:184"}
+  ],
+  "findings": [],
+  "summary": "v1.1.1 (versionCode 3) confirmed installed. 6/6 Maestro flows pass. QA-V11-1 fixed: Contact channel rows render dark crimson #65100D (92.2-93.5%) with a thin 2dp amber top rule and cream #FFF7EC text. QA-V11-2 fixed: order summary total renders as a 76px (27dp) box fully inside the viewport with dark glyphs on the #F7E8C7 ticket. Action buttons form a 2x2 grid (146x52dp each). Regression (nav amber/cream, touch targets, overlap scan, back-nav, copy toast) all pass. No new findings. Residual notes: amber top rule is intended; action row below fold in unscrolled state (expected); 'Send via Messenger' label tight but single-line."
+}

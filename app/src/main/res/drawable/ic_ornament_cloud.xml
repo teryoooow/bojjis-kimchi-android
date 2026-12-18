@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="100dp"
+    android:viewportWidth="120"
+    android:viewportHeight="100">
+    <!-- Korean cloud / scroll motif (decorative only) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8,90 C20,88 26,78 20,68 C12,56 22,40 38,42 C44,26 66,20 82,32 C98,24 116,36 112,54 C124,60 122,78 106,82"
+        android:strokeColor="@color/amber"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,92 C40,86 42,74 34,66 C28,58 34,46 46,46"
+        android:strokeColor="@color/amber"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M56,78 C50,72 52,60 64,56 C74,50 88,54 90,64 C92,74 84,82 74,82"
+        android:strokeColor="@color/amber"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,38 C64,34 66,24 76,22"
+        android:strokeColor="@color/amber"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M96,62 C102,68 100,78 92,80"
+        android:strokeColor="@color/amber"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+</vector>

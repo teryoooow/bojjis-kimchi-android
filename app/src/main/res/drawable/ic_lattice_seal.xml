@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- outer medallion ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,2 A22,22 0 1,0 24,46 A22,22 0 1,0 24,2 Z"
+        android:strokeColor="@color/amber"
+        android:strokeWidth="2.5" />
+    <!-- inner ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,6 A18,18 0 1,0 24,42 A18,18 0 1,0 24,6 Z"
+        android:strokeColor="@color/amber"
+        android:strokeWidth="1.2" />
+    <!-- Korean lattice frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M11,11 H37 V37 H11 Z"
+        android:strokeColor="@color/amber"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M11,24 H37 M24,11 V37"
+        android:strokeColor="@color/amber"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,15 L33,24 L24,33 L15,24 Z"
+        android:strokeColor="@color/amber"
+        android:strokeWidth="1.5" />
+</vector>

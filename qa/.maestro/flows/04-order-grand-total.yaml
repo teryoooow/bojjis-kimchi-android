@@ -1,0 +1,24 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 04 — Order tab: thousands separator formatting in the total
+- launchApp:
+    clearState: true
+- tapOn:
+    id: '.*nav_order'
+- waitForAnimationToEnd
+# Ensure Kimchi is selected (already the default), then raise quantity 1 -> 6
+- tapOn:
+    id: '.*chip_dish_kimchi'
+- tapOn:
+    id: '.*btn_qty_plus'
+- tapOn:
+    id: '.*btn_qty_plus'
+- tapOn:
+    id: '.*btn_qty_plus'
+- tapOn:
+    id: '.*btn_qty_plus'
+- tapOn:
+    id: '.*btn_qty_plus'
+# 6 × ₱200 = ₱1,200 (thousands separator)
+- assertVisible: '6× Kimchi — ₱1,200'
+- assertVisible: 'Total: ₱1,200'

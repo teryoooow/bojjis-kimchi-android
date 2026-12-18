@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bojji\'s Kimchi</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_order">Order</string>
+    <string name="nav_contact">Contact</string>
+    <string name="footer_fmt">© %1$d Bojji\'s Kimchi · Handmade with ♥</string>
+    <string name="copied_to_clipboard">Copied to clipboard!</string>
+    <string name="no_app_found">No app found to handle this link</string>
+    <string name="share_order_title">Share order</string>
+    <string name="menu_title">Menu</string>
+    <string name="order_title">Order</string>
+    <string name="contact_title">Contact</string>
+</resources>

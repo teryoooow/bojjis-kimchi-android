@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuites>
+  <testsuite name="Test Suite" device="R5CX52F15BX" tests="6" failures="0" time="147.8" timestamp="2026-12-18T11:24:16">
+    <testcase id="01-launch-menu" name="01-launch-menu" classname="01-launch-menu" file="qa\.maestro\flows\01-launch-menu.yaml" time="17.283" timestamp="2026-12-18T11:24:16" status="SUCCESS"/>
+    <testcase id="02-order-kimchi" name="02-order-kimchi" classname="02-order-kimchi" file="qa\.maestro\flows\02-order-kimchi.yaml" time="28.57" timestamp="2026-12-18T11:24:33" status="SUCCESS"/>
+    <testcase id="03-order-fried-rice-extras" name="03-order-fried-rice-extras" classname="03-order-fried-rice-extras" file="qa\.maestro\flows\03-order-fried-rice-extras.yaml" time="31.435" timestamp="2026-12-18T11:25:02" status="SUCCESS"/>
+    <testcase id="04-order-grand-total" name="04-order-grand-total" classname="04-order-grand-total" file="qa\.maestro\flows\04-order-grand-total.yaml" time="31.236" timestamp="2026-12-18T11:25:33" status="SUCCESS"/>
+    <testcase id="05-persistence" name="05-persistence" classname="05-persistence" file="qa\.maestro\flows\05-persistence.yaml" time="27.966" timestamp="2026-12-18T11:26:04" status="SUCCESS"/>
+    <testcase id="06-contact" name="06-contact" classname="06-contact" file="qa\.maestro\flows\06-contact.yaml" time="11.229" timestamp="2026-12-18T11:26:32" status="SUCCESS"/>
+  </testsuite>
+</testsuites>

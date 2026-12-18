@@ -1,0 +1,41 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 01 — Launch and Menu tab content parity
+# App opens on the Menu tab (default). Verify brand header and the full menu.
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: '.*txt_brand'
+- assertVisible: 'Bojji''s Kimchi'
+- assertVisible: 'OUR MENU'
+- scrollUntilVisible:
+    element:
+      text: 'Kimchi \(김치\)'
+    direction: DOWN
+- assertVisible: '₱200'
+- assertVisible: 'Half-tub available for ₱100'
+- assertVisible: 'BEST SELLER'
+- scrollUntilVisible:
+    element:
+      text: 'Fried Rice Kimchi \(김치볶음밥\)'
+    direction: DOWN
+- assertVisible: '₱100 each'
+# QA v1.1 fix: restyled Fried Rice card is taller; scroll the description
+# and 2x2 topping grid into view before asserting (they sat below the fold).
+- scrollUntilVisible:
+    element:
+      text: 'Wok-tossed kimchi fried rice — pick your favorite topping!'
+    direction: DOWN
+- assertVisible: 'Wok-tossed kimchi fried rice — pick your favorite topping!'
+- scrollUntilVisible:
+    element:
+      text: 'Korean Sausage'
+    direction: DOWN
+- assertVisible: 'Egg'
+- assertVisible: 'Odeng \(Fishcake\)'
+- assertVisible: 'Tteokbokki \(Ricecake\)'
+- assertVisible: 'Korean Sausage'
+- scrollUntilVisible:
+    element:
+      text: 'ADD ₱25 FOR ADDITIONAL TOPPINGS!'
+    direction: DOWN

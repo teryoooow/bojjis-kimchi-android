@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom-nav ICON tint. The checked icon sits on the amber active-indicator pill, so it must
+     be dark crimson (amber-on-amber was invisible); the label keeps color/nav_item_tint. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/menu_red_bar" android:state_checked="true" />
+    <item android:color="@color/cream" />
+</selector>

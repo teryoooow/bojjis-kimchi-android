@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="34dp"
+    android:viewportWidth="140"
+    android:viewportHeight="34">
+    <!-- notched ribbon banner -->
+    <path
+        android:fillColor="@color/ribbon_red"
+        android:pathData="M1.5,2.5 L126,2.5 L138.5,17 L126,31.5 L1.5,31.5 L14,17 Z"
+        android:strokeColor="@color/heading_red_deep"
+        android:strokeLineJoin="miter"
+        android:strokeWidth="1.5" />
+</vector>

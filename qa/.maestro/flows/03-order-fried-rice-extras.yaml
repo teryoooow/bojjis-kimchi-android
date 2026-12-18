@@ -1,0 +1,32 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 03 — Order tab: fried rice dishes, extra toppings, and summary math
+- launchApp:
+    clearState: true
+- tapOn:
+    id: '.*nav_order'
+- waitForAnimationToEnd
+# Switch dish to Fried Rice — Egg (price 100)
+- tapOn:
+    id: '.*chip_dish_egg'
+- assertVisible: '1× Fried Rice — Egg — ₱100'
+- assertVisible: 'Total: ₱100'
+# Add two extras: Odeng + Tteokbokki (₱25 each)
+- tapOn:
+    id: '.*chip_extra_odeng'
+- tapOn:
+    id: '.*chip_extra_tteok'
+- assertVisible:
+    text: '[\s\S]*\+ Odeng, Tteokbokki — ₱50[\s\S]*'
+- assertVisible: 'Total: ₱150'
+# Increase quantity to 2 (extras line scales: 25 × 2 extras × 2 qty = ₱100)
+- tapOn:
+    id: '.*btn_qty_plus'
+- assertVisible: 'Total: ₱300'
+- assertVisible:
+    text: '[\s\S]*\+ Odeng, Tteokbokki — ₱100[\s\S]*'
+# Switch dish to Fried Rice — Korean Sausage (extras remain selected)
+- tapOn:
+    id: '.*chip_dish_sausage'
+- assertVisible:
+    text: '[\s\S]*2× Fried Rice — Korean Sausage — ₱200[\s\S]*'

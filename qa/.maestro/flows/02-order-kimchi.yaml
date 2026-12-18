@@ -1,0 +1,35 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 02 — Order tab: Kimchi quantity math and Copy order action
+- launchApp:
+    clearState: true
+- tapOn:
+    id: '.*nav_order'
+- waitForAnimationToEnd
+# Default state: Kimchi selected, quantity 1
+- assertVisible: '1× Kimchi — ₱200'
+- assertVisible: 'Total: ₱200'
+# Quantity 1 -> 3
+- tapOn:
+    id: '.*btn_qty_plus'
+- tapOn:
+    id: '.*btn_qty_plus'
+- assertVisible: '3× Kimchi — ₱600'
+- assertVisible: 'Total: ₱600'
+# Quantity 3 -> 2
+- tapOn:
+    id: '.*btn_qty_minus'
+- assertVisible: '2× Kimchi — ₱400'
+- assertVisible: 'Total: ₱400'
+# Copy to clipboard (toast is flaky, so optional)
+# QA fix: btn_copy_order sits below the fold in the order NestedScrollView;
+# scroll it into view before tapping (was failing with "Element not found").
+- scrollUntilVisible:
+    element:
+      id: '.*btn_copy_order'
+    direction: DOWN
+- tapOn:
+    id: '.*btn_copy_order'
+- assertVisible:
+    text: 'Copied to clipboard!'
+    optional: true

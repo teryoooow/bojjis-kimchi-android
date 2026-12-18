@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (from website styles.css) -->
+    <color name="crimson">#9E241C</color>
+    <color name="crimson_mid">#B83222</color>
+    <color name="crimson_deep">#8C1F18</color>
+    <color name="gold">#D98A4E</color>
+    <color name="gold_soft">#E5A96C</color>
+    <color name="cream">#FBF4E8</color>
+    <color name="cream_card">#FCF7EE</color>
+    <color name="ink">#241F1D</color>
+    <color name="ink_soft">#3A322E</color>
+    <color name="ink_muted">#6B5E58</color>
+    <color name="white">#FFFFFF</color>
+    <color name="summary_bg">#F3E6D0</color>
+    <color name="ic_launcher_background">#FFF8EF</color>
+
+    <!-- Palette sampled from the printed menu artwork (design/reference-menu.jpg) -->
+    <color name="menu_red_bar">#65100D</color>
+    <color name="heading_red">#6B1410</color>
+    <color name="heading_red_deep">#5E0D0A</color>
+    <color name="ribbon_red">#B3231A</color>
+    <color name="amber">#E3A24A</color>
+    <color name="wheat_band">#F5DAAB</color>
+    <color name="orange_band">#E17A1D</color>
+    <color name="wheat_band_low">#F5D9AA</color>
+    <color name="amber_band">#F7C580</color>
+    <color name="sheet_cream">#FBF8EC</color>
+    <color name="card_cream">#FBF6EA</color>
+    <color name="ticket_cream">#F7E8C7</color>
+    <color name="tin_white">#FFF7EC</color>
+    <color name="egg">#F4E39B</color>
+    <color name="odeng">#A8D5C5</color>
+    <color name="tteok">#F5C2CE</color>
+    <color name="sausage">#D9CEF0</color>
+    <color name="outer_bg_top">#98281D</color>
+    <color name="outer_bg_bottom">#66110E</color>
+    <color name="chili_green">#4C7A34</color>
+</resources>

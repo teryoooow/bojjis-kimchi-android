@@ -1,0 +1,41 @@
+{
+  "verdict": "Passed",
+  "flows_passed": 6,
+  "flows_failed": [],
+  "checks": [
+    { "name": "Install & package/version", "status": "PASS", "evidence": "pm list packages contains com.bojjis.kimchi.app; dumpsys package versionName=1.0 versionCode=1 minSdk=24 targetSdk=34" },
+    { "name": "Flow 01-launch-menu", "status": "PASS", "evidence": "junit.xml testcase 01-launch-menu SUCCESS 16.31s" },
+    { "name": "Flow 02-order-kimchi", "status": "PASS", "evidence": "junit.xml testcase 02-order-kimchi SUCCESS 32.506s (after scroll fix)" },
+    { "name": "Flow 03-order-fried-rice-extras", "status": "PASS", "evidence": "junit.xml testcase 03 SUCCESS 30.2s" },
+    { "name": "Flow 04-order-grand-total", "status": "PASS", "evidence": "junit.xml testcase 04 SUCCESS 32.441s" },
+    { "name": "Flow 05-persistence", "status": "PASS", "evidence": "junit.xml testcase 05 SUCCESS 29.125s" },
+    { "name": "Flow 06-contact", "status": "PASS", "evidence": "junit.xml testcase 06 SUCCESS 9.962s" },
+    { "name": "Menu content parity", "status": "PASS", "evidence": "ui-menu.xml / ui-menu-scrolled.xml: prices ₱200, half-tub ₱100, ₱100 each, ₱25 callout, toppings" },
+    { "name": "Order math & summary", "status": "PASS", "evidence": "ui-order-changed.xml: 2x Fried Rice — Egg — ₱200 + Odeng, Tteokbokki — ₱100, Total ₱300" },
+    { "name": "Thousands separator", "status": "PASS", "evidence": "flow 04 asserted 6× Kimchi — ₱1,200 / Total: ₱1,200" },
+    { "name": "Contact channels + footer", "status": "PASS", "evidence": "ui-contact.xml: Facebook, m.me/bojikimchi, SMS: 09614724006, footer © 2026" },
+    { "name": "Copy order toast", "status": "PASS", "evidence": "logcat Toast show caller MainActivity.copyOrder:184; flow 02 optional toast assert COMPLETED" },
+    { "name": "Back from Order -> Menu", "status": "PASS", "evidence": "keyevent 4 -> nav_menu selected=true, MainActivity still foreground" },
+    { "name": "Back from Menu -> exit", "status": "PASS", "evidence": "keyevent 4 -> mCurrentFocus = launcher" },
+    { "name": "Send via Messenger (no send)", "status": "PASS", "evidence": "opened com.facebook.katana; no message sent" },
+    { "name": "Text SMS (no send)", "status": "PASS", "evidence": "opened ResolverActivity 'Open with ... Messages'; no message sent" },
+    { "name": "Layout sanity (bounds)", "status": "PASS", "evidence": "no out-of-screen/zero-size/sub-2px text nodes across hierarchy dumps" }
+  ],
+  "findings": [
+    {
+      "id": "QA-1",
+      "severity": "INFORMATIONAL",
+      "finding": "Test-flow defect (not app): 02-order-kimchi tapped btn_copy_order below the fold without scrolling -> Element not found on first run; fixed by adding scrollUntilVisible.",
+      "evidence": "First run '[Failed] 02-order-kimchi ... Element not found: Id matching regex: .*btn_copy_order'; button appears only after scroll (ui-order-scrolled.xml).",
+      "recommendation": "Keep scrollUntilVisible step; no app change needed."
+    },
+    {
+      "id": "QA-2",
+      "severity": "INFORMATIONAL",
+      "finding": "Verification limitation: on-device clipboard read-back unavailable (Android 17/Samsung semclipboard); content verified via source + toast + unit tests instead of raw paste.",
+      "evidence": "adb shell dumpsys clipboard -> empty output.",
+      "recommendation": "Optional instrumented test reading ClipboardManager directly."
+    }
+  ],
+  "summary": "6/6 Maestro flows pass (junit.xml failures=0). All manual checks pass: menu/order/contact content parity with contract, order math and en-PH thousands separator, copy-order toast, back-button behaviour, SMS/Messenger handlers open (nothing sent), persistence. No CRITICAL/HIGH/MEDIUM/LOW app defects. One flow-side scroll fix applied to 02-order-kimchi (INFORMATIONAL). App left installed; device returned to home screen."
+}

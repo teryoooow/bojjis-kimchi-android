@@ -1,0 +1,137 @@
+{
+  "verdict": "Passed",
+  "version": "1.1.2",
+  "versionCode": 4,
+  "device": "R5CX52F15BX (SM-A556E, Android 17, 1080x2340 @450dpi)",
+  "flows_passed": 6,
+  "flows_failed": 0,
+  "checks": [
+    {
+      "name": "version-confirm",
+      "status": "PASS",
+      "evidence": "dumpsys package com.bojjis.kimchi.app -> versionName=1.1.2 versionCode=4 (after adb install -r Success)"
+    },
+    {
+      "name": "flow-syntax",
+      "status": "PASS",
+      "evidence": "bash qa/validate-syntax.sh -> 'Result: 6 checked, 0 failed'"
+    },
+    {
+      "name": "maestro-flows",
+      "status": "PASS",
+      "evidence": "6/6 passed in 2m33s; junit-v1.1.2.xml tests=6 failures=0"
+    },
+    {
+      "name": "glitch1-nav-icon-menu",
+      "status": "PASS",
+      "evidence": "amber pill [90,2014][269,2103]; dark #65100D icon glyph n=1272 (>100), bbox [155,2031][204,2086] centred (180,2058)=pill centre; inset L65/R65/T17/B17 (fully inside pill)"
+    },
+    {
+      "name": "glitch1-nav-icon-order",
+      "status": "PASS",
+      "evidence": "amber pill [450,2014][629,2103]; dark icon glyph n=1880, bbox [515,2031][564,2086] centred (540,2058); inset L65/R65/T17/B17"
+    },
+    {
+      "name": "glitch1-nav-icon-contact",
+      "status": "PASS",
+      "evidence": "amber pill [810,2014][989,2103]; dark icon glyph n=755, bbox [875,2034][924,2083] centred (900,2058); inset L65/R65/T20/B20"
+    },
+    {
+      "name": "glitch1-inactive-icons-cream",
+      "status": "PASS",
+      "evidence": "inactive cells' icon glyphs cream #FBF4E8: menu-active shot order=1880/contact=736 cream px; order-active shot menu=1231/contact=736; contact-active shot menu=1231/order=1880"
+    },
+    {
+      "name": "glitch1-nav-labels",
+      "status": "PASS",
+      "evidence": "active label amber: menu 874 / order 854 / contact 1136 px; inactive labels cream 697-934 px (0 amber)"
+    },
+    {
+      "name": "glitch1-nav-selected-state",
+      "status": "PASS",
+      "evidence": "hierarchy selected=true on nav_menu/order/contact respectively in menu/order/contact dumps"
+    },
+    {
+      "name": "glitch2-title-text",
+      "status": "PASS",
+      "evidence": "txt_rice_title text='Fried Rice Kimchi (김치볶음밥)' (exact full string)"
+    },
+    {
+      "name": "glitch2-title-single-line",
+      "status": "PASS",
+      "evidence": "bounds [106,701][974,774] w=868 h=73px (26dp); glyph rows = ONE band [716,766] (51 rows)"
+    },
+    {
+      "name": "glitch2-hangul-unbroken",
+      "status": "PASS",
+      "evidence": "glyph x-extent [191,888] w=698 of 868 (slack 170px); no >40px intra-line gaps"
+    },
+    {
+      "name": "glitch2-title-price-no-overlap",
+      "status": "PASS",
+      "evidence": "txt_rice_title [106,701][974,774] vs txt_rice_price [722,628][979,681]: y-intersection 0 (title top 701 > price bottom 681)"
+    },
+    {
+      "name": "glitch2-pill-present",
+      "status": "PASS",
+      "evidence": "price pill red #B3231A n=8499 px + white '₱100 each' text n=1863 px"
+    },
+    {
+      "name": "glitch2-pill-clearance",
+      "status": "PASS",
+      "evidence": "pill bottom=681, first title glyph row=716 -> clearance 35px (12.4dp)"
+    },
+    {
+      "name": "glitch3-brand-centre",
+      "status": "PASS",
+      "evidence": "txt_brand [275,483][804,595] cx=539.5; PIL glyph centre 539.5 (target 540)"
+    },
+    {
+      "name": "glitch3-menu-row-centre",
+      "status": "PASS",
+      "evidence": "OUR MENU row LinearLayout [177,618][902,720] cx=539.5 (target 540); PIL heading_red_deep glyph centre 536.0"
+    },
+    {
+      "name": "glitch3-emblem-centre",
+      "status": "PASS",
+      "evidence": "img_logo [415,185][663,370] cx=539.0 (target 540)"
+    },
+    {
+      "name": "glitch3-taglines",
+      "status": "PASS",
+      "evidence": "txt_tagline_top [67,247][399,326] left, txt_tagline_bottom [680,247][1013,326] right; PIL ink_soft left=8255 right=8967"
+    },
+    {
+      "name": "regression-contact-rows",
+      "status": "PASS",
+      "evidence": "body #65100D dominant: facebook 90.5%, messenger 90.7%, sms 92.6%; cream title + wheat subtitle + amber top rule (5052px each)"
+    },
+    {
+      "name": "regression-order-total-visible",
+      "status": "PASS",
+      "evidence": "txt_summary_total 'Total: ₱300' [145,1774][935,1850] h=76px (>=50px), bottom 1850 inside section_order viewport [0,89][1080,1980]; dark glyph 7.4%, ticket cream 90.6%"
+    },
+    {
+      "name": "regression-touch-targets",
+      "status": "PASS",
+      "evidence": "all >=48dp when fully visible: nav 128x80dp, dish chips 114-206x48dp, extra chips 54-126x48dp, qty 48x48dp, action buttons 146x52dp (scrolled), channel links 332x68dp"
+    },
+    {
+      "name": "regression-overlap-scan",
+      "status": "PASS",
+      "evidence": "no unexpected overlaps/clipping across menu-top, menu-fried-rice, order, contact, order-extras; only intentional Kimchi ₱200 pill-over-title-band (unchanged design)"
+    },
+    {
+      "name": "regression-back-nav",
+      "status": "PASS",
+      "evidence": "keyevent 4 from Order -> nav_menu selected=true"
+    },
+    {
+      "name": "regression-copy-toast",
+      "status": "PASS",
+      "evidence": "logcat: VRI[Toast] reportDrawFinished + WindowManager performShowLocked Toast + 'Toast already killed. pkg=com.bojjis.kimchi.app'"
+    }
+  ],
+  "findings": [],
+  "summary": "v1.1.2 (versionCode 4) confirmed installed on R5CX52F15BX. All 6 Maestro flows pass (6/6). All three reported UI glitches verified fixed on-device with deterministic hierarchy+PIL evidence: (1) active nav icon is now dark #65100D on the amber pill and clearly visible (755-1880 dark glyph px per tab, centred, fully inside the 180x90px pill), inactive icons cream; (2) Fried Rice title renders as one auto-sized line 'Fried Rice Kimchi (김치볶음밥)' (73px tall) with Hangul unbroken and the ₱100 each pill floating above it (35px clearance, no bounds intersection); (3) brand/OUR MENU row/emblem centres all at x=539-539.5 (target 540). Regression spot-checks (contact rows #65100D, order total visible unscrolled, touch targets >=48dp, back-nav, copy toast) all pass. No new defects."
+}

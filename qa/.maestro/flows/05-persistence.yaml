@@ -1,0 +1,31 @@
+appId: com.bojjis.kimchi.app
+---
+# Flow 05 — Order state persists across app restart (SharedPreferences)
+- launchApp:
+    clearState: true
+- tapOn:
+    id: '.*nav_order'
+- waitForAnimationToEnd
+# Build order: Fried Rice — Odeng, extra Egg, quantity 2
+- tapOn:
+    id: '.*chip_dish_odeng'
+- tapOn:
+    id: '.*chip_extra_egg'
+- tapOn:
+    id: '.*btn_qty_plus'
+# 2 × ₱100 = ₱200 dish, + 1 extra × ₱25 × 2 qty = ₱50 -> Total ₱250
+- assertVisible:
+    text: '[\s\S]*2× Fried Rice — Odeng — ₱200[\s\S]*'
+- assertVisible:
+    text: '[\s\S]*\+ Egg — ₱50[\s\S]*'
+- assertVisible: 'Total: ₱250'
+# Restart WITHOUT clearing state (SharedPreferences must survive)
+- stopApp
+- launchApp
+# App reopens on the Menu tab; re-select Order tab
+- tapOn:
+    id: '.*nav_order'
+- waitForAnimationToEnd
+- assertVisible:
+    text: '[\s\S]*2× Fried Rice — Odeng — ₱200[\s\S]*'
+- assertVisible: 'Total: ₱250'

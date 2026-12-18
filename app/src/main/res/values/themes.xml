@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BojjisKimchi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/crimson</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/amber</item>
+        <item name="colorOnSecondary">@color/ink</item>
+        <item name="colorSurface">@color/sheet_cream</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:colorBackground">@color/outer_bg_top</item>
+        <item name="android:windowBackground">@color/outer_bg_top</item>
+        <item name="android:statusBarColor">@color/menu_red_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/menu_red_bar</item>
+    </style>
+
+    <!-- Rounded-square logo shape (24dp corners) -->
+    <style name="ShapeAppearance.Bojjis.Logo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- Full circle shape (topping photos, channel icons) -->
+    <style name="ShapeAppearance.Bojjis.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Rounded photo (menu card photo) -->
+    <style name="ShapeAppearance.Bojjis.Photo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Bottom navigation active indicator pill (amber/gold) -->
+    <style name="Widget.Bojjis.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/amber</item>
+    </style>
+
+    <style name="Bojjis.SectionTitle" parent="">
+        <item name="android:textColor">@color/heading_red_deep</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="Bojjis.OrderLabel" parent="">
+        <item name="android:textColor">@color/heading_red</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:layout_marginTop">18dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Widget.Bojjis.Chip.Dish" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_dish_bg</item>
+        <item name="android:textColor">@color/chip_dish_text</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">2dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="chipIconVisible">false</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Bojjis.Chip.Extra" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_extra_bg</item>
+        <item name="android:textColor">@color/chip_extra_text</item>
+        <item name="chipStrokeColor">@color/chip_stroke</item>
+        <item name="chipStrokeWidth">2dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="chipIconVisible">false</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Bojjis.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/ribbon_red</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/ink</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="rippleColor">#40FFFFFF</item>
+    </style>
+
+    <style name="Widget.Bojjis.Button.Secondary" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/heading_red_deep</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/sheet_cream</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/heading_red_deep</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.Bojjis.Button.Qty" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/heading_red_deep</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/sheet_cream</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="strokeColor">@color/ink</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+    </style>
+
+</resources>
